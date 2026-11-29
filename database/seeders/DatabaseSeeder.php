@@ -250,5 +250,7 @@ Staff: consult notes and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
